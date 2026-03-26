@@ -1,0 +1,74 @@
+/* ===== Grille de cartes ===== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  width: 100%;
+}
+
+/* ===== Chaque carte (image à gauche, texte à droite) ===== */
+.card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 45%;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  gap: 20px;
+  padding: 15px;
+}
+
+/* Image à gauche */
+.card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+/* Texte à droite */
+.card h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0;
+  color: #333333;
+}
+
+.card h2 {
+  color: #333333;
+}
+
+/* Inline list for social links */
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0px 20px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 960px) {
+  .card {
+    width: 80%;
+  }
+}
+
+@media (max-width: 720px) {
+  .card {
+    width: 90%;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 540px) {
+  .card {
+    width: 95%;
+  }
+}
